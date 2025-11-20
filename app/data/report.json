@@ -1,0 +1,1184 @@
+{
+  "R001": {
+    "name": "Muskan Kumari",
+    "rollNumber": "20",
+    "class": "8",
+    "aptitudeScore": 22,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Disciplined, science-focused, helpful and strong team leader with high logical ability.",
+    "analysis": {
+      "summary": "Muskan disciplined, logical and socially aware student hai. Science aur maths me strong understanding ke saath helping nature aur teamwork bhi achha hai. Day 1 se study start karna uski strongest habit hai.",
+      "strengths": [
+        "Strong Science and Math reasoning",
+        "Teamwork and leadership",
+        "High discipline (Day 1 study habit)",
+        "Helping and empathetic nature"
+      ],
+      "weaknesses": [
+        "Over-helping sometimes reduces personal focus",
+        "Public speaking confidence improve karne ki need"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Social", "Enterprising"],
+      "meanings": {
+        "Investigative": "Curiosity and problem-solving mindset",
+        "Social": "Helping, communication and empathy",
+        "Enterprising": "Leadership and decision-making ability"
+      }
+    },
+    "careerSuggestions": [
+      "Doctor / Healthcare",
+      "Civil Services (IAS/IPS)",
+      "Scientist / Research",
+      "Science Teacher",
+      "Psychologist / Counsellor",
+      "NGO / Social Leadership"
+    ],
+    "improvements": [
+      "Maintain Day 1 study consistency",
+      "Practice public speaking or group discussion",
+      "Balance helping behaviour with academics",
+      "Explore science projects for deeper understanding"
+    ]
+  },
+
+  "R002": {
+    "name": "Raj",
+    "rollNumber": "24",
+    "class": "8",
+    "aptitudeScore": 21,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Logical, math-strong student with helping nature and consistent study habits.",
+    "analysis": {
+      "summary": "Raj logical thinker hai. Math uska strong subject hai aur problem solving me natural talent hai. Day 1 se preparation karta hai jo high discipline show karta hai. Helping nature ke saath calm personality hai.",
+      "strengths": [
+        "Strong mathematical reasoning",
+        "Consistent and disciplined study pattern",
+        "Problem-solving mindset",
+        "Helpful behaviour"
+      ],
+      "weaknesses": [
+        "Communication clarity improve ho sakti hai",
+        "Overthinking during problem-solving reduce karna hoga"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Social", "Conventional"],
+      "meanings": {
+        "Investigative": "Analytical and reasoning mindset",
+        "Social": "Helping people and teamwork",
+        "Conventional": "Structured and organized thinking"
+      }
+    },
+    "careerSuggestions": [
+      "Engineer (Software / Mechanical)",
+      "Teacher (Maths)",
+      "Banking / Finance / Accountant",
+      "Civil Services",
+      "Data Analyst"
+    ],
+    "improvements": [
+      "Improve communication confidence",
+      "Solve different types of math problems for flexibility",
+      "Try participating in group tasks more actively"
+    ]
+  },
+
+  "R003": {
+    "name": "Raviranjan Kumar",
+    "rollNumber": "26",
+    "class": "8",
+    "aptitudeScore": 22,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Science-oriented, helpful, and team-friendly student with strong curiosity.",
+    "analysis": {
+      "summary": "Raviranjan curious, social and science-driven student hai. Nature ke saath kaam karne ka interest uski environmental awareness show karta hai. Teamwork me comfortable aur helping behaviour strong hai.",
+      "strengths": [
+        "Good science understanding",
+        "High curiosity",
+        "Teamwork",
+        "Empathy and social awareness"
+      ],
+      "weaknesses": [
+        "Last-day study habit weakens performance",
+        "Focus time increase karna hoga"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Social", "Realistic"],
+      "meanings": {
+        "Investigative": "Scientific thinking",
+        "Social": "Helping attitude",
+        "Realistic": "Hands-on, practical learning style"
+      }
+    },
+    "careerSuggestions": [
+      "Environmental Scientist",
+      "Defence (Non-technical roles)",
+      "Forest / Wildlife Department",
+      "Science Teacher",
+      "Geography / Earth Science Expert"
+    ],
+    "improvements": [
+      "1 week earlier preparation start kare",
+      "Daily 1 hour study routine fix kare",
+      "Reduce phone usage during study time"
+    ]
+  },
+
+  "R004": {
+    "name": "Sakshi Snehi",
+    "rollNumber": "29",
+    "class": "8",
+    "aptitudeScore": 21,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Creative artistic student with strong interest in S.S.T and design.",
+    "analysis": {
+      "summary": "Sakshi extremely creative aur artistic student hai. S.S.T me strong interest uski storytelling, imagination aur observation ability show karta hai. Drawing/painting natural talent hai.",
+      "strengths": [
+        "High creativity",
+        "Strong S.S.T observation",
+        "Good design thinking ability"
+      ],
+      "weaknesses": [
+        "1 day before exam study habit is harmful",
+        "Concept retention improve karna hoga",
+        "Technical awareness low for now"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Artistic", "Social", "Investigative"],
+      "meanings": {
+        "Artistic": "Creativity and imagination",
+        "Social": "Helping people",
+        "Investigative": "Curiosity about history & geography"
+      }
+    },
+    "careerSuggestions": [
+      "Graphic Design",
+      "Fashion Design",
+      "Content Creation / Art Influencer",
+      "S.S.T Teacher",
+      "Interior Designer",
+      "Journalism (Arts & Culture)"
+    ],
+    "improvements": [
+      "Study at least 1 week before exam",
+      "Improve concept clarity in theory subjects",
+      "Practice sketching with discipline"
+    ]
+  },
+
+  "R005": {
+    "name": "Divyanshu Singh",
+    "rollNumber": "36",
+    "class": "8",
+    "aptitudeScore": 23,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "High-confidence team leader with strong math interest and mechanical curiosity.",
+    "analysis": {
+      "summary": "Divyanshu natural team leader aur confident student hai. Machines me interest aur math reasoning dono strong combination hain. Helping nature ke saath discipline average hai.",
+      "strengths": [
+        "Leadership ability",
+        "Mechanical and gadget curiosity",
+        "Strong logical ability"
+      ],
+      "weaknesses": [
+        "Study routine unstable",
+        "Focus consistency improve karni hogi"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Realistic", "Enterprising", "Investigative"],
+      "meanings": {
+        "Realistic": "Machines and hands-on tasks",
+        "Enterprising": "Leadership & initiative",
+        "Investigative": "Logical problem solving"
+      }
+    },
+    "careerSuggestions": [
+      "Engineering (Mechanical / Electrical)",
+      "Indian Armed Forces",
+      "Cricket / Sports Leadership",
+      "Tech Repair Specialist",
+      "Entrepreneurship"
+    ],
+    "improvements": [
+      "Daily study routine follow kare",
+      "Exam preparation at least 7–10 days before start kare",
+      "Focus improve karne ke liye digital distraction reduce kare"
+    ]
+  },
+
+  "R006": {
+    "name": "Amrit Raj",
+    "rollNumber": "7",
+    "class": "8",
+    "aptitudeScore": 23,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Strong math student with logical mindset, creativity interest and consistent preparation.",
+    "analysis": {
+      "summary": "Amrit highly logical student hai jise math and reasoning me natural talent hai. Machines and computers me interest dikhata hai ki uska technical mindset strong hai. Study pattern consistent hai and he prepares 1 week before.",
+      "strengths": [
+        "Excellent mathematical reasoning",
+        "Creative thinking ability",
+        "Technical curiosity",
+        "Good discipline"
+      ],
+      "weaknesses": [
+        "Concepts ko real-life me apply karne ka skill improve ho sakta hai",
+        "Teamwork me active participation thoda kam"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Realistic", "Conventional"],
+      "meanings": {
+        "Investigative": "Problem-solving and analytical thinking",
+        "Realistic": "Machines, computers and hands-on tasks",
+        "Conventional": "Structured and logical approach"
+      }
+    },
+    "careerSuggestions": [
+      "Software Engineer",
+      "Data Scientist",
+      "Robotics Engineer",
+      "Computer Programmer",
+      "Game Developer"
+    ],
+    "improvements": [
+      "Group activities me participation badhaye",
+      "Complex math problems solve kare to flexibility badhegi",
+      "Daily 1 hour focused study routine maintain kare"
+    ]
+  },
+
+  "R007": {
+    "name": "Ananya Kumari",
+    "rollNumber": "8",
+    "class": "8",
+    "aptitudeScore": 20,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Creative student with strong S.S.T interest, good drawing skills and helping nature.",
+    "analysis": {
+      "summary": "Ananya creative aur socially aware student hai. Chess playing analytical thinking improve karta hai. S.S.T me interest uske observation and memory ko strong dikhata hai. Drawing uski artistic side ko reflect karta hai.",
+      "strengths": [
+        "Creative thinking",
+        "Strong S.S.T observation",
+        "Helping nature",
+        "Good teamwork"
+      ],
+      "weaknesses": [
+        "Math me confidence improve karna hoga",
+        "Exam preparation timing thoda late hai"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Artistic", "Social", "Investigative"],
+      "meanings": {
+        "Artistic": "Creativity and imagination",
+        "Social": "Helping and teamwork",
+        "Investigative": "Observation and curiosity"
+      }
+    },
+    "careerSuggestions": [
+      "Teacher (S.S.T)",
+      "Content Writer / Storytelling",
+      "Graphic Designer",
+      "Psychologist",
+      "Counsellor"
+    ],
+    "improvements": [
+      "Math practice daily 30 minutes kare",
+      "Exam preparation at least 10 days before start kare",
+      "Creative hobbies ko structured banaaye (journals, drawing sessions)"
+    ]
+  },
+
+  "R008": {
+    "name": "Arpita Rani",
+    "rollNumber": "11",
+    "class": "8",
+    "aptitudeScore": 20,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Analytical, machine-curious student with storytelling skills and helping attitude.",
+    "analysis": {
+      "summary": "Arpita logical aur problem-solving nature wali student hai. Machines aur computers me interest uski technical side ko highlight karta hai. Story writing creative imagination ko strong banata hai.",
+      "strengths": [
+        "Logical thinking",
+        "Creative writing",
+        "Helping behaviour",
+        "Curiosity for machines"
+      ],
+      "weaknesses": [
+        "Exam preparation timing improve ki jarurat",
+        "Attention span kabhi-kabhi kam hota hai"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Realistic", "Artistic"],
+      "meanings": {
+        "Investigative": "Math and logic-based thinking",
+        "Realistic": "Interest in machines and practical tasks",
+        "Artistic": "Storytelling and imagination"
+      }
+    },
+    "careerSuggestions": [
+      "Software Developer",
+      "Robotics Engineer",
+      "Content Writer",
+      "Tech Journalist",
+      "Computer Technician"
+    ],
+    "improvements": [
+      "Study schedule exam se 1–2 weeks pehle start kare",
+      "Attention improve karne ke liye reading habit maintain kare",
+      "Machines ke basics (hardware, components) seekhna start kare"
+    ]
+  },
+
+  "R009": {
+    "name": "Rahul Kumar",
+    "rollNumber": "23",
+    "class": "8",
+    "aptitudeScore": 17,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Tech-curious student with interest in math and business mindset.",
+    "analysis": {
+      "summary": "Rahul moderate aptitude score ke bawajood math aur science me genuine interest rakhta hai. Machines kholna uski practical curiosity ko show karta hai. But discipline aur exam preparation poor hai.",
+      "strengths": [
+        "Tech curiosity",
+        "Math interest",
+        "Analytical base present"
+      ],
+      "weaknesses": [
+        "Low consistency",
+        "1 day before study habit is harmful",
+        "Focus time weak",
+        "Basic concepts me depth thodi kam"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Realistic", "Investigative", "Enterprising"],
+      "meanings": {
+        "Realistic": "Machines and hands-on curiosity",
+        "Investigative": "Math and problem-solving",
+        "Enterprising": "Business mindset"
+      }
+    },
+    "careerSuggestions": [
+      "Electrician / Technician",
+      "Engineering (if discipline improves)",
+      "Business / Entrepreneurship",
+      "Computer Hardware Repair",
+      "Mechanical Trades"
+    ],
+    "improvements": [
+      "Daily study habit banana zaroori",
+      "1 day before padhai bilkul band kare",
+      "Basics strong karne ke liye math and science revision daily kare",
+      "Mobile time control kare"
+    ]
+  },
+
+  "R010": {
+    "name": "Lalan Maurya",
+    "rollNumber": "18",
+    "class": "8",
+    "aptitudeScore": 17,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Social, friendly student with interest in science and leadership.",
+    "analysis": {
+      "summary": "Lalan friendly, outgoing aur social student hai. Leadership qualities dikhata hai aur science me interest rakhta hai. Machines kholna uski realistic curiosity ko reflect karta hai. Lekin academic consistency kam hai.",
+      "strengths": [
+        "Leadership qualities",
+        "Friendly and social nature",
+        "Curiosity about machines"
+      ],
+      "weaknesses": [
+        "Low discipline in studies",
+        "Focus issues",
+        "Exam preparation weak"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Social", "Realistic", "Enterprising"],
+      "meanings": {
+        "Social": "Helping and interacting with people",
+        "Realistic": "Machines and hands-on interest",
+        "Enterprising": "Leadership and business interest"
+      }
+    },
+    "careerSuggestions": [
+      "Police / Defence",
+      "Business",
+      "Mechanical trades",
+      "Teacher (Science)",
+      "Social services"
+    ],
+    "improvements": [
+      "Daily study routine fix kare",
+      "Exam preparation at least 1 week before start kare",
+      "Focus improve karne ke liye mobile time reduce kare",
+      "Science basics strengthen kare"
+    ]
+  },
+
+  "R011": {
+    "name": "Aanand",
+    "rollNumber": "null",
+    "class": "8",
+    "aptitudeScore": 21,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Socially aware student with strong interest in science and history, good leadership tendency.",
+    "analysis": {
+      "summary": "Aanand apne samaj aur society ke bare me curiosity rakhta hai. Science and social science dono me interest uski analytical + social awareness mix personality show karta hai. Leadership aur helping nature strong hai.",
+      "strengths": [
+        "Social awareness",
+        "Good science understanding",
+        "Helping behaviour",
+        "Leadership qualities"
+      ],
+      "weaknesses": [
+        "Exam preparation thodi late hoti hai",
+        "Focus kabhi-kabhi unstable hota hai"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Social", "Investigative", "Enterprising"],
+      "meanings": {
+        "Social": "Helping people and community awareness",
+        "Investigative": "Curiosity and analysis",
+        "Enterprising": "Leadership and initiative"
+      }
+    },
+    "careerSuggestions": [
+      "Civil Services (IAS/IPS)",
+      "Teacher (History/Social Science)",
+      "Social Worker / NGO",
+      "Police/Administrative Services",
+      "Journalism"
+    ],
+    "improvements": [
+      "Exam preparation 15 days pehle start kare",
+      "Daily reading habit banaye",
+      "Public speaking improve kare"
+    ]
+  },
+
+  "R012": {
+    "name": "Ashutosh Kumar",
+    "rollNumber": "12",
+    "class": "8",
+    "aptitudeScore": 21,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Logical student with interest in math and S.S.T, good teamwork habits.",
+    "analysis": {
+      "summary": "Ashutosh thinking-focused aur logical student hai. Math uska strong point hai. Social science me interest reasoning aur observation ko reflect karta hai. Teamwork me comfortable hai.",
+      "strengths": [
+        "Mathematical reasoning",
+        "Good observation in S.S.T",
+        "Teamwork",
+        "Logical problem solving"
+      ],
+      "weaknesses": [
+        "Concept clarity consistent nahi hoti",
+        "Revision habit improve karne ki need"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Conventional", "Social"],
+      "meanings": {
+        "Investigative": "Math and logic",
+        "Conventional": "Structured thinking",
+        "Social": "Teamwork"
+      }
+    },
+    "careerSuggestions": [
+      "Chartered Accountant",
+      "Banking/Finance",
+      "Teacher (Math/S.S.T)",
+      "Civil Services",
+      "Data Analyst"
+    ],
+    "improvements": [
+      "Daily math practice kare",
+      "Revision weekly schedule me add kare",
+      "Exam 10–12 days pehle prepare kare"
+    ]
+  },
+
+  "R013": {
+    "name": "Unknown-thin",
+    "rollNumber": "null",
+    "class": "8",
+    "aptitudeScore": 21,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Friendly student with S.S.T interest, leadership tendency and improved discipline.",
+    "analysis": {
+      "summary": "Is student me social awareness strong hai. S.S.T uska favourite subject hai, jo memory and observation skills ko reflect karta hai. Team leadership aur helping nature dono present hain.",
+      "strengths": [
+        "Social awareness",
+        "Good memory (S.S.T oriented)",
+        "Helping nature",
+        "Leadership tendency"
+      ],
+      "weaknesses": [
+        "Conceptual clarity me improvement ki need",
+        "Discipline irregular kabhi-kabhi"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Social", "Artistic", "Enterprising"],
+      "meanings": {
+        "Social": "Helping people",
+        "Artistic": "Creative tasks like drawing",
+        "Enterprising": "Leadership and initiative"
+      }
+    },
+    "careerSuggestions": [
+      "Teacher (S.S.T)",
+      "Journalist",
+      "Social Worker",
+      "Counsellor",
+      "Public Speaker"
+    ],
+    "improvements": [
+      "Exam preparation 1 week pehle start kare",
+      "Daily reading habit develop kare",
+      "Leadership confidence improve kare"
+    ]
+  },
+
+  "R014": {
+    "name": "Chhotan Kumar",
+    "rollNumber": "16",
+    "class": "8",
+    "aptitudeScore": 22,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Athletic student with strong sports interest, leadership qualities and social motivation.",
+    "analysis": {
+      "summary": "Chhotan sports-oriented student hai jiska main focus cricket hai. Leadership qualities strong hain aur team environment me acha perform karta hai. Academics me average interest but S.S.T me thoda strength hai.",
+      "strengths": [
+        "Sports talent",
+        "Leadership",
+        "Teamwork",
+        "High confidence"
+      ],
+      "weaknesses": [
+        "1 day before study habit poor",
+        "Academic consistency low",
+        "Focus sports me zyada tilt"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Realistic", "Social", "Enterprising"],
+      "meanings": {
+        "Realistic": "Physical activities",
+        "Social": "Teamwork and helping",
+        "Enterprising": "Leadership"
+      }
+    },
+    "careerSuggestions": [
+      "Sports (Cricket Player/Coach)",
+      "Police/Defence",
+      "Fitness Trainer",
+      "Sports Management",
+      "NCC/Army Cadet"
+    ],
+    "improvements": [
+      "Exam preparation discipline strong kare",
+      "Daily 1–1.5 hour study routine fix kare",
+      "Sports + study balance maintain kare"
+    ]
+  },
+
+  "R015": {
+    "name": "Shivansh Kumar",
+    "rollNumber": "33",
+    "class": "8",
+    "aptitudeScore": 20,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Team-friendly student with interest in science and math and leadership qualities.",
+    "analysis": {
+      "summary": "Shivansh team-oriented student hai jo science and math me interest rakhta hai. Leadership qualities strong hain aur social behaviour bhi balanced hai. Day-1 study habit excellent discipline show karta hai.",
+      "strengths": [
+        "Good science/maths interest",
+        "Leadership",
+        "Teamwork",
+        "Strong discipline"
+      ],
+      "weaknesses": [
+        "Technical depth abhi basic level pe hai",
+        "Attention sometimes fluctuates"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Social", "Investigative", "Enterprising"],
+      "meanings": {
+        "Social": "Teamwork and helping",
+        "Investigative": "Science and analysis",
+        "Enterprising": "Leadership and initiative"
+      }
+    },
+    "careerSuggestions": [
+      "Engineer",
+      "Armed Forces",
+      "Teacher (Math/Science)",
+      "Civil Services",
+      "Business/Entrepreneurship"
+    ],
+    "improvements": [
+      "Science/maths depth increase kare through practice",
+      "Group discussions me confident participation kare",
+      "Daily revision routine set kare"
+    ]
+  },
+
+  "R016": {
+    "name": "Rishi Raj",
+    "rollNumber": "28",
+    "class": "8",
+    "aptitudeScore": 22,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Science-strong, tech-curious student with interest in dance, music, and nature.",
+    "analysis": {
+      "summary": "Rishi Raj science-focused student hai jisko machines aur gadgets me strong curiosity hai. Nature ke sath kaam karne ka interest environmental awareness show karta hai. Dance aur music se creativity bhi visible hai.",
+      "strengths": [
+        "Strong science reasoning",
+        "Mechanical and computer curiosity",
+        "Creative expression (dance/music)",
+        "Good discipline (Day-1 study)"
+      ],
+      "weaknesses": [
+        "Sometimes emotional distraction hota hai",
+        "Consistency in revision improve karna hoga"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Realistic", "Artistic"],
+      "meanings": {
+        "Investigative": "Curiosity and scientific thinking",
+        "Realistic": "Machines and hands-on tasks",
+        "Artistic": "Dance/music creativity"
+      }
+    },
+    "careerSuggestions": [
+      "Engineer (Mechanical/Computer)",
+      "Scientist",
+      "Robotics/Automation",
+      "Environmental Science",
+      "Dance/Music as a side career"
+    ],
+    "improvements": [
+      "Daily revision routine maintain kare",
+      "Creative hobbies aur study ka balance rakhe",
+      "Science projects me participate kare"
+    ]
+  },
+
+  "R017": {
+    "name": "Mintulal Yadav",
+    "rollNumber": "19",
+    "class": "8",
+    "aptitudeScore": 20,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Socially responsible student with interest in S.S.T and helping people.",
+    "analysis": {
+      "summary": "Mintulal highly social, cooperative and helpful student hai. S.S.T me strong interest uski observation capacity aur memory ko show karta hai. Leadership attitude aur community understanding good hai.",
+      "strengths": [
+        "Strong social awareness",
+        "Helping nature",
+        "Leadership qualities",
+        "Teamwork"
+      ],
+      "weaknesses": [
+        "Science/maths depth thoda kam",
+        "Confidence kabhi-kabhi low hota hai"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Social", "Investigative", "Realistic"],
+      "meanings": {
+        "Social": "Helping community",
+        "Investigative": "Observation about society",
+        "Realistic": "Ground-level problem solving"
+      }
+    },
+    "careerSuggestions": [
+      "Social Worker",
+      "Civil Services",
+      "Teacher (S.S.T)",
+      "NGO Leadership",
+      "Environmental Services"
+    ],
+    "improvements": [
+      "Daily reading habit develop kare",
+      "Confidence-building activities kare",
+      "Exam preparation 10 days pehle start kare"
+    ]
+  },
+
+  "R018": {
+    "name": "Areeba Shaheen",
+    "rollNumber": "10",
+    "class": "8",
+    "aptitudeScore": 22,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Strong writer/speaker with interest in S.S.T and innovation mindset.",
+    "analysis": {
+      "summary": "Areeba writer-minded aur articulate student hai. English, S.S.T, and social communication skills strong hain. Problem solving ability bhi achhi hai. Innovation ka interest creative + logical combo show karta hai.",
+      "strengths": [
+        "Writing and speaking",
+        "Good S.S.T observation",
+        "Helping attitude",
+        "Logical thinking"
+      ],
+      "weaknesses": [
+        "Math me confidence vary karta hai",
+        "Sometimes easily distracted"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Artistic", "Social", "Investigative"],
+      "meanings": {
+        "Artistic": "Writing and creativity",
+        "Social": "Helping and communication",
+        "Investigative": "Curiosity in facts and analysis"
+      }
+    },
+    "careerSuggestions": [
+      "Journalist / News Reporter",
+      "Writer / Author",
+      "Public Speaker / Debater",
+      "Teacher (English/S.S.T)",
+      "Civil Services"
+    ],
+    "improvements": [
+      "Maths regular practice kare",
+      "Speaking confidence stage activities se improve kare",
+      "Study routine 1 week pehle start kare"
+    ]
+  },
+
+  "R019": {
+    "name": "Shalvi Singh",
+    "rollNumber": "31",
+    "class": "8",
+    "aptitudeScore": 23,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "High-potential student with strong math ability, leadership, and tech curiosity.",
+    "analysis": {
+      "summary": "Shalvi multi-talented student hai — maths strong, machines curiosity high, and leadership ability solid. Dance, reading, and music uski creativity ko perfectly balance karte hain. Overall, she is an excellent all-rounder.",
+      "strengths": [
+        "Strong mathematical reasoning",
+        "Leadership",
+        "Tech curiosity",
+        "Creative hobbies"
+      ],
+      "weaknesses": [
+        "Focus kabhi-kabhi break hota hai",
+        "Consistency in long-term planning improve karna hoga"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Realistic", "Enterprising"],
+      "meanings": {
+        "Investigative": "Math reasoning and science interest",
+        "Realistic": "Machines and practical tasks",
+        "Enterprising": "Leadership and initiative"
+      }
+    },
+    "careerSuggestions": [
+      "Engineer (Computer/Mechanical)",
+      "Data Scientist",
+      "Robotics Engineer",
+      "Civil Services",
+      "Tech Entrepreneurship"
+    ],
+    "improvements": [
+      "Daily deep focus practice kare",
+      "Math and science Olympiad try kare",
+      "Study routine stable rakhe"
+    ]
+  },
+
+  "R020": {
+    "name": "Aisha Kumari",
+    "rollNumber": "null",
+    "class": "8",
+    "aptitudeScore": 23,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Strong social, logical and helping-nature student with interest in science and Hindi.",
+    "analysis": {
+      "summary": "Aisha disciplined, empathetic aur logical student hai. Science and social science me strong interest usko analytical + communicative domains me fit banata hai. Leadership and helping behaviour dono present hain.",
+      "strengths": [
+        "Leadership ability",
+        "Helping nature",
+        "Strong S.S.T understanding",
+        "Good discipline"
+      ],
+      "weaknesses": [
+        "Maths confidence thoda low",
+        "Distraction kabhi-kabhi hota hai"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Social", "Investigative", "Artistic"],
+      "meanings": {
+        "Social": "Helping and leadership",
+        "Investigative": "Science and analysis",
+        "Artistic": "Reading and storytelling"
+      }
+    },
+    "careerSuggestions": [
+      "Teacher (Science/Hindi)",
+      "Civil Services",
+      "Psychologist",
+      "Social Worker",
+      "Writer/Orator"
+    ],
+    "improvements": [
+      "Maths practice regularly kare",
+      "Study routine maintain rakhe",
+      "Public speaking practice kare"
+    ]
+  },
+  
+   "R021": {
+    "name": "Aman Kumar",
+    "rollNumber": "5",
+    "class": "8",
+    "aptitudeScore": 16,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Creative + tech-interested student with strong artistic skills and mechanical curiosity.",
+    "analysis": {
+      "summary": "Aman creative aur tech-curious student hai jise drawing, painting aur machines me strong interest hai. Lekin aptitude score low aaya hai, jo batata hai ki basics aur focus strong nahi hai. Potential high hai but discipline weak.",
+      "strengths": [
+        "Strong creativity (art & drawing)",
+        "Good mechanical curiosity",
+        "Interest in science and facts",
+        "Innovation mindset"
+      ],
+      "weaknesses": [
+        "Low aptitude score — basics weak",
+        "Study consistency low",
+        "Distraction zyada hota hai",
+        "Exam preparation weak"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Artistic", "Realistic", "Investigative"],
+      "meanings": {
+        "Artistic": "Drawing and creativity",
+        "Realistic": "Machines and hands-on curiosity",
+        "Investigative": "Analytical and science interest"
+      }
+    },
+    "careerSuggestions": [
+      "Graphic Designer",
+      "Animation Artist",
+      "Robotics Technician",
+      "Machine Technician",
+      "Product Designer"
+    ],
+    "improvements": [
+      "Daily 1 hour study routine follow kare",
+      "Exam preparation 10 days pehle start kare",
+      "Mobile usage control kare",
+      "Science and math basics strong kare"
+    ]
+  },
+
+  "R022": {
+    "name": "Rishav Kumar",
+    "rollNumber": "27",
+    "class": "8",
+    "aptitudeScore": 22,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Patriotic, athletic student with math strength and interest in defence.",
+    "analysis": {
+      "summary": "Rishav patriotic aur disciplined mindset rakhta hai. Kabaddi and physical activity uski Realistic strength dikhata hai. NDA ya Air Force jaise goals leadership + bravery combo show karte hain.",
+      "strengths": [
+        "Math strong",
+        "Physical fitness",
+        "Determination",
+        "Patriotism and leadership"
+      ],
+      "weaknesses": [
+        "Academic focus inconsistent",
+        "Revision habit weak",
+        "Stress management required"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Realistic", "Investigative", "Enterprising"],
+      "meanings": {
+        "Realistic": "Physical strength and practicality",
+        "Investigative": "Math reasoning",
+        "Enterprising": "Leadership for defence"
+      }
+    },
+    "careerSuggestions": [
+      "Indian Air Force",
+      "NDA Officer",
+      "Police/Defence",
+      "Sports Coaching",
+      "Army Technical Roles"
+    ],
+    "improvements": [
+      "Daily study and revision routine banaye",
+      "Fitness + academics ka balance rakhe",
+      "Exam preparation at least 1 week before start kare"
+    ]
+  },
+
+  "R023": {
+    "name": "Aadarsh Kumar",
+    "rollNumber": "1",
+    "class": "8",
+    "aptitudeScore": 23,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Calm, logical thinker with strong math ability and helping nature.",
+    "analysis": {
+      "summary": "Aadarsh deep thinker aur logical student hai. Math me strong hold dikhata hai aur helping nature strong social skills show karta hai. Leadership qualities bhi present hain.",
+      "strengths": [
+        "Excellent math skills",
+        "Calm thinking",
+        "Helping nature",
+        "Leadership qualities"
+      ],
+      "weaknesses": [
+        "Sometimes overthinking",
+        "Confidence inconsistent"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Social", "Conventional"],
+      "meanings": {
+        "Investigative": "Analysis and math",
+        "Social": "Helping and leadership",
+        "Conventional": "Organized and structured thinking"
+      }
+    },
+    "careerSuggestions": [
+      "Engineer",
+      "Civil Services (IAS)",
+      "Teacher (Math)",
+      "Data Analyst",
+      "Psychology/Counselling"
+    ],
+    "improvements": [
+      "Public speaking practice kare",
+      "Complex math problems solve kare",
+      "Overthinking reduce karne ke liye planning habit banaye"
+    ]
+  },
+
+  "R024": {
+    "name": "Sudhanshu Singh",
+    "rollNumber": "35",
+    "class": "8",
+    "aptitudeScore": 23,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Creative + logical student with interest in design, facts, and nature.",
+    "analysis": {
+      "summary": "Sudhanshu balanced student hai jisme creativity aur logic dono strong hain. Drawing, project making, and stories uski artistic side show karte hain. Math & science reasoning strong hai.",
+      "strengths": [
+        "Creative imagination",
+        "Math/science balanced skills",
+        "Helping nature",
+        "Interest in moral values"
+      ],
+      "weaknesses": [
+        "Leadership confidence low hoti hai",
+        "Exam study late start hoti hai"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Artistic", "Investigative", "Social"],
+      "meanings": {
+        "Artistic": "Drawing and design",
+        "Investigative": "Facts and analysis",
+        "Social": "Helping and communication"
+      }
+    },
+    "careerSuggestions": [
+      "Architect",
+      "Graphic Designer",
+      "Scientist",
+      "Teacher",
+      "Writer/Content Creator"
+    ],
+    "improvements": [
+      "Exam preparation 10–15 days pehle start kare",
+      "Leadership confidence improve kare",
+      "Projects ko structured way me create kare"
+    ]
+  },
+
+  "R025": {
+    "name": "Ayush Kumar",
+    "rollNumber": "14",
+    "class": "8",
+    "aptitudeScore": 22,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Analytical student with strong science reasoning and business mindset.",
+    "analysis": {
+      "summary": "Ayush logical, disciplined aur observation-based learner hai. Science strong subject hai aur business dream enterprising qualities show karta hai. Billionaire goal his strong ambition show karta hai.",
+      "strengths": [
+        "Strong science reasoning",
+        "Business mindset",
+        "Day-1 study discipline",
+        "Sharp observation"
+      ],
+      "weaknesses": [
+        "Overconfidence kabhi-kabhi problem ban sakta hai",
+        "Team involvement thoda kam hota hai"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Enterprising", "Conventional"],
+      "meanings": {
+        "Investigative": "Science and analysis",
+        "Enterprising": "Business and ambition",
+        "Conventional": "Organized and structured thinking"
+      }
+    },
+    "careerSuggestions": [
+      "Entrepreneur",
+      "Engineer (Tech/Product)",
+      "Business Analyst",
+      "Scientist",
+      "Civil Services"
+    ],
+    "improvements": [
+      "Teamwork strongly improve kare",
+      "Business goals ke sath study consistency banaye rakhe",
+      "Deep research habits develop kare"
+    ]
+  },
+
+  "R026": {
+    "name": "Pranav Dubay",
+    "rollNumber": "null",
+    "class": "8",
+    "aptitudeScore": 10,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Creative, curious student with strong interest in animation, machines, and stories but low academic discipline.",
+    "analysis": {
+      "summary": "Pranav extremely creative and multi-interest student hai. Animation, gadget curiosity aur storytelling uske high potential ko show karte hain. Lekin aptitude score low aaya hai — meaning basics weak, discipline poor और consistency missing.",
+      "strengths": [
+        "High creativity",
+        "Animation and design interest",
+        "Machine curiosity",
+        "Storytelling"
+      ],
+      "weaknesses": [
+        "Low aptitude score — needs foundation strengthening",
+        "Poor discipline (1 day before study)",
+        "Focus bahut weak",
+        "Basics unclear"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Artistic", "Realistic", "Investigative"],
+      "meanings": {
+        "Artistic": "Animation and storytelling",
+        "Realistic": "Machines and hands-on thinking",
+        "Investigative": "Curiosity about science"
+      }
+    },
+    "careerSuggestions": [
+      "Animator",
+      "Video Editor",
+      "Graphic Designer",
+      "Robotics Technician",
+      "Creative Director (long-term)"
+    ],
+    "improvements": [
+      "Daily study routine zaroor banaye",
+      "Basics strong karne ke liye NCERT focus kare",
+      "Mobile time reduce kare",
+      "Exam preparation 10–15 days pehle kare"
+    ]
+  },
+
+  "R027": {
+    "name": "Unknown-wide",
+    "rollNumber": "null",
+    "class": "8",
+    "aptitudeScore": 18,
+    "maxAptitudeScore": 25,
+    "morality":"High",
+    "shortDescription": "Logical student with interest in math, coding, machines and invention mindset.",
+    "analysis": {
+      "summary": "Ye student tech-minded aur logically strong hai. Maths and coding me interest future technology-oriented mindset show karta hai. Machines kholna Realistic curiosity ko show karta hai.",
+      "strengths": [
+        "Logical and analytical thinking",
+        "Tech and coding interest",
+        "Invention mindset",
+        "Machine curiosity"
+      ],
+      "weaknesses": [
+        "Focus inconsistent",
+        "Study discipline weak",
+        "Revision habits poor"
+      ]
+    },
+    "interestArea": {
+      "hollandCodes": ["Investigative", "Realistic", "Enterprising"],
+      "meanings": {
+        "Investigative": "Logic and coding",
+        "Realistic": "Machines and practical tasks",
+        "Enterprising": "Business interest"
+      }
+    },
+    "careerSuggestions": [
+      "Software Developer",
+      "Robotics Engineer",
+      "Electronics Technician",
+      "Entrepreneur",
+      "Mechanical Design"
+    ],
+    "improvements": [
+      "1 month before study ka routine maintain kare",
+      "Daily coding/maths practice kare",
+      "Focus-improving exercises kare"
+    ]
+  }
+}
+
+
+
+
+
+
+
+
