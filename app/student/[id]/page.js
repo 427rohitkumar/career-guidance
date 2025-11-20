@@ -5,7 +5,7 @@ export default async  function StudentPage({ params }) {
   const { id } = await params;
    const student = report[id];         
   return (
-    <div className="w-full px-8 lg:px-32 py-8">
+    <div className="w-full px-4 lg:px-32 py-8">
        <ActionAreaCard student={student} />
     </div>
   );

@@ -11,12 +11,12 @@ export default function ActionAreaCard({ student }) {
     <div className="w-full bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
       
       {/* Banner Image */}
-      <div className="w-full h-80 relative">
+      <div className="w-full h-28 lg:h-80 relative">
         <Image
           src={studentBanner}
           alt="student-banner"
           fill
-          className="object-cover"
+          className="object-containe lg:object-cover"
         />
       </div>
 
